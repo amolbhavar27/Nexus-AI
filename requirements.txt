@@ -1,4 +1,11 @@
+
 fastapi[standard]
 pydantic
-uvicorn
 sqlalchemy
+aiosqlite
+greenlet
+pwdlib[argon2]
+pyjwt
+pydantic-settings
+
+
